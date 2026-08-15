@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Nihit Agarwal — Web Developer, Shopify & WordPress specialist, and AI automation builder." />
+  <title>Nihit Agarwal — Web Developer & AI Automation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f5f1e9;--paper:#fbf9f5;--ink:#171717;--muted:#77736b;--line:#ddd6ca;--gold:#b48a4a;--dark:#17191d;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.5}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    nav{position:sticky;top:0;z-index:20;background:rgba(245,241,233,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(221,214,202,.75)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:700;letter-spacing:.08em}.brand span{color:var(--gold)}
+    .links{display:flex;gap:28px;font-size:14px;color:#4f4b45}.links a:hover{color:var(--gold)}.nav-cta{padding:10px 16px;border:1px solid var(--ink);border-radius:999px;font-size:13px}
+    .hero{padding:100px 0 85px;display:grid;grid-template-columns:1.25fr .75fr;gap:70px;align-items:center}.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:20px}
+    h1{font-size:clamp(48px,7vw,86px);line-height:.95;letter-spacing:-.055em;margin:0 0 28px;max-width:800px}.serif{font-family:'Playfair Display',serif;font-weight:500}.hero p{font-size:18px;color:var(--muted);max-width:650px;margin:0 0 32px}.buttons{display:flex;gap:12px;flex-wrap:wrap}.btn{padding:13px 19px;border-radius:999px;font-weight:600;font-size:14px}.btn.dark{background:var(--dark);color:#fff}.btn.light{border:1px solid var(--line);background:var(--paper)}
+    .portrait-card{background:var(--dark);border-radius:30px;padding:20px;position:relative;overflow:hidden}.portrait-card:after{content:'';position:absolute;width:220px;height:220px;border-radius:50%;background:#e8bd39;right:-80px;top:-70px;opacity:.9}.portrait{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:22px;display:block;position:relative;z-index:1;object-position:center}.portrait-note{position:relative;z-index:2;color:#fff;padding:18px 6px 4px;display:flex;justify-content:space-between;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.portrait-note span:last-child{color:#d7c29e}
+    section{padding:90px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.section-kicker{color:var(--gold);font-size:12px;text-transform:uppercase;letter-spacing:.16em;font-weight:700}.section-title{font-size:42px;letter-spacing:-.035em;margin:7px 0 0}.section-intro{max-width:450px;color:var(--muted);font-size:15px}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--paper);border-radius:22px;overflow:hidden}.stat{padding:25px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;font-size:28px;letter-spacing:-.03em}.stat span{color:var(--muted);font-size:13px}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:28px;min-height:270px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}.project:hover{transform:translateY(-4px);border-color:#c6b89f}.project-top{display:flex;justify-content:space-between;gap:20px}.tag{font-size:11px;color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.12em}.project h3{font-size:26px;letter-spacing:-.03em;margin:15px 0 10px}.project p{color:var(--muted);font-size:14px;max-width:520px}.project-link{font-size:13px;font-weight:700}.project-link:hover{color:var(--gold)}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:28px;background:var(--dark);color:#fff;border-radius:24px;min-height:210px}.service:nth-child(2){background:#25282d}.service:nth-child(3){background:#302b25}.service small{color:#d3bc92;letter-spacing:.12em;text-transform:uppercase}.service h3{font-size:24px;margin:35px 0 10px}.service p{color:#c5c4c0;font-size:14px}
+    .timeline{position:relative;margin-left:8px}.timeline:before{content:'';position:absolute;left:8px;top:8px;bottom:8px;width:1px;background:var(--line)}.role{position:relative;padding:0 0 42px 42px}.role:before{content:'';position:absolute;left:2px;top:6px;width:13px;height:13px;background:var(--gold);border-radius:50%;box-shadow:0 0 0 6px var(--bg)}.role-head{display:flex;justify-content:space-between;gap:20px}.role h3{margin:0;font-size:21px}.date{color:var(--gold);font-size:13px;font-weight:700;white-space:nowrap}.company{font-size:13px;color:var(--muted);margin:4px 0 10px}.role ul{margin:0;padding-left:18px;color:#5e5a53;font-size:14px}.role li{margin:6px 0}
+    .tool-grid{display:flex;flex-wrap:wrap;gap:10px}.pill{border:1px solid var(--line);background:var(--paper);padding:10px 14px;border-radius:999px;font-size:13px}
+    .contact{background:var(--dark);color:#fff;border-radius:32px;padding:55px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}.contact h2{font-size:48px;line-height:1;letter-spacing:-.04em;margin:8px 0 16px}.contact p{color:#c8c6c0;max-width:600px}.contact .btn.light{background:#fff;border:0}.contact-links{display:flex;gap:12px;flex-wrap:wrap}.contact-links a{padding:11px 15px;border:1px solid #47494d;border-radius:999px;font-size:13px}.contact-links a:hover{border-color:#d4b476;color:#d4b476}
+    footer{padding:28px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between}
+    @media(max-width:850px){.links{display:none}.hero{grid-template-columns:1fr;padding-top:65px}.portrait-card{max-width:470px}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.projects,.services{grid-template-columns:1fr}.section-head{display:block}.section-intro{margin-top:15px}.contact{grid-template-columns:1fr;padding:35px}.contact h2{font-size:38px}.role-head{display:block}.date{display:block;margin-top:5px}}
+    @media(max-width:520px){.wrap{width:min(100% - 28px,1160px)}.hero{padding:55px 0}.hero p{font-size:16px}.section-title{font-size:34px}.stats{grid-template-columns:1fr 1fr}.stat{padding:18px}.stat strong{font-size:23px}.project,.service{padding:22px}.contact{border-radius:24px}}
+  </style>
+</head>
+<body>
+  <nav><div class="wrap nav"><a class="brand" href="#top">NIHIT <span>AGARWAL</span></a><div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div><a class="nav-cta" href="mailto:nihitagarwal5@gmail.com">Let's talk</a></div></nav>
+  <main id="top">
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">Web Developer · Shopify · AI Automation</div>
+        <h1>I build <span class="serif">digital experiences</span> that work.</h1>
+        <p>I’m Nihit — a web developer and entrepreneur combining Shopify, WordPress, e-commerce and AI-assisted automation to build practical digital products and business systems.</p>
+        <div class="buttons"><a class="btn dark" href="#work">View my work</a><a class="btn light" href="mailto:nihitagarwal5@gmail.com">Available for remote work</a></div>
+      </div>
+      <div class="portrait-card"><img class="portrait" src="assets/nihit.jpg" alt="Nihit Agarwal"><div class="portrait-note"><span>Bareilly · India</span><span>Remote / Worldwide</span></div></div>
+    </div>
+
+    <section><div class="wrap"><div class="stats"><div class="stat"><strong>1.5+</strong><span>Years software development</span></div><div class="stat"><strong>Shopify</strong><span>Live e-commerce store</span></div><div class="stat"><strong>AI</strong><span>Automation tools & workflows</span></div><div class="stat"><strong>MBA</strong><span>Marketing & business</span></div></div></div></section>
+
+    <section id="work"><div class="wrap"><div class="section-head"><div><div class="section-kicker">Selected work</div><h2 class="section-title">Projects I’ve built</h2></div><p class="section-intro">A mix of production websites, e-commerce and automation projects built through professional work and independent ventures.</p></div>
+      <div class="projects">
+        <article class="project"><div><div class="project-top"><span class="tag">01 · E-commerce</span><span>↗</span></div><h3>Navura.in</h3><p>Built and launched a live Shopify fashion store independently. Worked across storefront design, collections, product workflows, e-commerce operations and ongoing optimization.</p></div><a class="project-link" href="https://navura.in" target="_blank" rel="noreferrer">Visit live store →</a></article>
+        <article class="project"><div><div class="project-top"><span class="tag">02 · AI / Automation</span><span>↗</span></div><h3>AI Automation Tool</h3><p>Built an AI-assisted automation tool to reduce repetitive business workflows, combining AI, APIs and automated processes.</p></div><span class="project-link">Private / portfolio demo available</span></article>
+        <article class="project"><div><div class="project-top"><span class="tag">03 · WordPress</span><span>↗</span></div><h3>Algoscale.com</h3><p>Professional WordPress development experience at Algoscale, including responsive pages, Elementor, UI implementation, optimization and production maintenance.</p></div><span class="project-link">Professional project</span></article>
+        <article class="project"><div><div class="project-top"><span class="tag">04 · WordPress</span><span>↗</span></div><h3>Insighto.ai</h3><p>WordPress website development and customization with a focus on responsive UI, page implementation and performance improvements.</p></div><span class="project-link">Professional project</span></article>
+      </div>
+    </div></section>
+
+    <section id="services"><div class="wrap"><div class="section-head"><div><div class="section-kicker">What I do</div><h2 class="section-title">Useful by design.</h2></div><p class="section-intro">I use AI as a force multiplier — not as a substitute for understanding the product, user or business.</p></div>
+      <div class="services"><div class="service"><small>01 · E-commerce</small><h3>Shopify</h3><p>Store builds, theme customization, collections, product pages, Liquid, integrations and conversion-focused improvements.</p></div><div class="service"><small>02 · Websites</small><h3>WordPress</h3><p>Business websites, Elementor builds, responsive pages, WooCommerce, SEO and performance improvements.</p></div><div class="service"><small>03 · Systems</small><h3>AI Automation</h3><p>AI-assisted tools, workflow automation, APIs and practical systems that reduce repetitive work.</p></div></div>
+    </div></section>
+
+    <section id="experience"><div class="wrap"><div class="section-head"><div><div class="section-kicker">Career</div><h2 class="section-title">Experience</h2></div><p class="section-intro">A developer who moved from professional software development into building real-world products and businesses.</p></div>
+      <div class="timeline">
+        <div class="role"><div class="role-head"><h3>Founder & E-commerce Developer</h3><span class="date">2026 — Present</span></div><div class="company">Navura</div><ul><li>Built and launched Navura.in independently on Shopify.</li><li>Own storefront customization, catalog workflows, e-commerce operations and optimization.</li><li>Build AI-assisted automation tools and workflows for business operations.</li></ul></div>
+        <div class="role"><div class="role-head"><h3>Store Owner</h3><span class="date">Mar 2025 — Present</span></div><div class="company">Linen Club Bareilly</div><ul><li>Manage premium retail operations, customer experience, inventory and sales.</li><li>Lead local marketing, promotions and business-growth activities.</li></ul></div>
+        <div class="role"><div class="role-head"><h3>Software Developer</h3><span class="date">Nov 2022 — Jan 2024</span></div><div class="company">Algoscale · Remote</div><ul><li>Developed and maintained production WordPress websites using WordPress and Elementor.</li><li>Created responsive UI sections, handled improvements and fixes, and worked with HTML, CSS and JavaScript.</li></ul></div>
+        <div class="role"><div class="role-head"><h3>Software Developer Intern</h3><span class="date">Jul 2022 — Nov 2022</span></div><div class="company">Algoscale</div><ul><li>Created and updated WordPress pages, responsive layouts and website sections.</li><li>Assisted with maintenance, troubleshooting and feature implementation.</li></ul></div>
+        <div class="role"><div class="role-head"><h3>Digital Marketing Intern</h3><span class="date">Jan 2022 — Jun 2022</span></div><div class="company">PerfoPtIm</div><ul><li>Worked on SEO, website content, landing pages and digital marketing support.</li></ul></div>
+      </div>
+    </div></section>
+
+    <section><div class="wrap"><div class="section-head"><div><div class="section-kicker">Toolkit</div><h2 class="section-title">Tools I work with</h2></div></div><div class="tool-grid"><span class="pill">Shopify</span><span class="pill">Shopify Liquid</span><span class="pill">WordPress</span><span class="pill">Elementor</span><span class="pill">HTML5</span><span class="pill">CSS3</span><span class="pill">JavaScript</span><span class="pill">Python</span><span class="pill">REST APIs</span><span class="pill">Git / GitHub</span><span class="pill">AI Tools</span><span class="pill">Automation</span><span class="pill">WooCommerce</span><span class="pill">SEO</span><span class="pill">Canva</span><span class="pill">Figma</span></div></div></section>
+
+    <section id="contact"><div class="wrap"><div class="contact"><div><div class="section-kicker">Let’s build something</div><h2>Looking for a remote developer?</h2><p>I’m open to remote full-time roles, contract work and freelance projects across Shopify, WordPress, web development and AI automation.</p><div class="contact-links"><a href="mailto:nihitagarwal5@gmail.com">Email me</a><a href="tel:+919927084838">Call</a><a href="https://www.linkedin.com/in/nihitagarwal5" target="_blank" rel="noreferrer">LinkedIn</a></div></div><a class="btn light" href="mailto:nihitagarwal5@gmail.com?subject=Remote%20opportunity%20for%20Nihit">Start a conversation →</a></div></div></section>
+  </main>
+  <footer class="wrap"><span>© 2026 Nihit Agarwal</span><span>Shopify · WordPress · AI Automation</span></footer>
+</body>
+</html>
